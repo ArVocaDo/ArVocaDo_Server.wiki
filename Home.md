@@ -1,4 +1,4 @@
-Welcome to the Server_Pickple wiki!
+Welcome to the ArVocaDo_Server wiki!
 
 API 명세서
 
