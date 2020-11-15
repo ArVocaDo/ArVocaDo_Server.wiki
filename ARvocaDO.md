@@ -1,4 +1,4 @@
-Welcome to the ArVocaDo_Server wiki!
+Welcome to the ARvocaDo_Server wiki!
 
 API 명세서
 
