@@ -12,4 +12,7 @@ API 명세서
 * [`/auth/signup/check?email={email}` - 이메일 중복확인](이메일중복확인)
 
 ## category
-* [`/category` - 카테고리조회](카테고리조회)
+* [`/category` - 카테고리 조회](카테고리조회)
+
+## word
+* [`/word?category={categoryIdx}` - 카테고리별 단어목록조회](카테고리별단어목록조회)
