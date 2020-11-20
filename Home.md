@@ -13,6 +13,7 @@ API 명세서
 
 ## category
 * [`/category` - 카테고리 조회](카테고리조회)
+* [`/category/progress` - 학습진도 저장](학습진도저장)
 
 ## word
 * [`/word?category={categoryIdx}` - 카테고리별 단어목록조회](카테고리별단어목록조회)
