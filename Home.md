@@ -17,3 +17,7 @@ API 명세서
 
 ## word
 * [`/word?category={categoryIdx}` - 카테고리별 단어목록조회](카테고리별단어목록조회)
+
+## scrap
+* [`/scrap` - 단어 스크랩](단어스크랩)
+* [`/scrap` - 스크랩 단어 조회)(스크랩단어조회)
