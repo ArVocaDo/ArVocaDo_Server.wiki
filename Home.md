@@ -12,10 +12,12 @@ API 명세서
 * [`/auth/signup/check?email={email}` - 이메일 중복확인](이메일중복확인)
 
 ## category
+* [`/category` - 카테고리 등록](서버 등록용)
 * [`/category` - 카테고리 조회](카테고리조회)
 * [`/category/progress` - 학습진도 저장](학습진도저장)
 
 ## word
+* [`/word` - 단어 등록](서버 등록용)
 * [`/word?category={categoryIdx}` - 카테고리별 단어목록조회](카테고리별단어목록조회)
 
 ## scrap
