@@ -2,7 +2,7 @@ Welcome to the ARvocaDo_Server wiki!
 
 API 명세서
 
-### BASE URL : http://13.209.121.249:3000
+### BASE URL : http://arvocado-edu.tk
 
 * [`완료된 API` - 완료된 API](완료된API)
 
