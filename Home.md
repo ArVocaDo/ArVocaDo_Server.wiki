@@ -10,6 +10,7 @@ API 명세서
 * [`/auth/signin` - 로그인](로그인)
 * [`/auth/signup` - 회원가입](회원가입)
 * [`/auth/signup/check?email={email}` - 이메일 중복확인](이메일중복확인)
+* [`/auth/token` - 토큰 확인](토큰확인)
 
 ## category
 * [`/category` - 카테고리 등록(서버 등록용)](카테고리등록-서버등록용)
